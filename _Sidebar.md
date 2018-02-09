@@ -10,13 +10,13 @@
 
 # Ntuple making
 
-## 2017
+## 2017 data
 
 [[Installing, Compiling and Ntuples (Run II, 94X, v1)]]
 
 [[Installing, Compiling and Ntuples (Run II, 92X, v1)]]
 
-## 2016
+## 2016 data
 
 [[Installing, Compiling and Ntuples (Run II, 80X, miniAOD v2)]]
 

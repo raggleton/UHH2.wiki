@@ -13,7 +13,10 @@ First, we need to output lumi info using the `brilcalc` tool, which is probably 
 Do:
 
 ```
-brilcalc lumi --normtag /cvmfs/cms-bril.cern.ch/cms-lumi-pog/Normtags/normtag_BRIL.json -i /afs/cern.ch/cms/CAF/CMSCOMM/COMM_DQM/certification/Collisions17/13TeV/.../.../TheGoldenJson.txt --byls -o TempOut.csv
+brilcalc lumi \
+--normtag /cvmfs/cms-bril.cern.ch/cms-lumi-pog/Normtags/normtag_BRIL.json \
+-i /afs/cern.ch/cms/CAF/CMSCOMM/COMM_DQM/certification/Collisions17/13TeV/.../.../TheGoldenJson.txt \
+--byls -o TempOut.csv
 ```
 
 where the txt file is the Golden JSON path, and you should check which is the recommended normtag file.

@@ -24,7 +24,13 @@ The data and MC histograms are created separately.
 Do:
 
 ```
-pileupCalc.py -i MyAnalysisJSON.txt --inputLumiJSON PileupJSON.txt --calcMode true --minBiasXsec 69200 --maxPileupBin 100 --numPileupBins 100  MyDataPileupHistogram.root
+pileupCalc.py -i MyAnalysisJSON.txt \
+--inputLumiJSON PileupJSON.txt \
+--calcMode true \
+--minBiasXsec 69200 \
+--maxPileupBin 100 \
+--numPileupBins 100 \
+MyDataPileupHistogram.root
 ```
 
 where:
